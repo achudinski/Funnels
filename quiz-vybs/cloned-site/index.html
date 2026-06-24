@@ -1,0 +1,1000 @@
+    <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- GEOIP Data:
+IP: 212.199.40.250
+Array
+(
+    [postal_code] => 
+    [subdivision_1_iso_code] => TA
+    [subdivision_1_name] => Tel Aviv
+    [city_name] => Tel Aviv
+    [country] => IL
+)
+
+-->
+<script>window.MF=window.MF||{};window.MF.geoData={"postal_code":"","subdivision_1_iso_code":"TA","subdivision_1_name":"Tel Aviv","city_name":"Tel Aviv","country":"IL"};window.MF.ipAddress="212.199.40.250";</script>        <!-- OneTrust Cookies Consent Notice start -->
+<script src="scripttemplates/otSDKStub.js"
+        type="text/javascript"
+        charset="UTF-8"
+        data-domain-script="#"
+        >
+</script>
+<script type="text/javascript">
+    function OptanonWrapper() { }
+    </script>
+<!-- OneTrust Cookies Consent Notice end -->
+
+        <!-- START CMJS -->
+<script type="text/plain" class="optanon-category-C0001-C0002-C0003-C0004-C0005">
+    console.log('CM: OK');
+    document.cookie = 'mf-unique=ec73a044de760e020a7cde25b02d0e68;path=/;expires=1782381574';
+</script>
+<!-- END CMJS -->
+        <!-- CUSTOM HEADER -->
+
+<meta charset="UTF-8">
+<link rel="shortcut icon" href="cms-assets/images/63c02ffc17e9b1eb9a04a562/healthy_wallet_favicon_2.svg" type="image/x-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VYBS Reward Quiz</title>
+  <link rel="preconnect" href="index.html">
+  <link rel="preconnect" href="index.html" crossorigin>
+  <link href="index.html/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet"><!-- END CUSTOM HEADER -->
+        <!-- CUSTOM CSS -->
+<style>
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
+      font-family: 'Poppins', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background: linear-gradient(160deg, #4e5bf0 0%, #7c50d8 100%);
+    }
+
+    main {
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    #confettiCanvas {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    /* ===== LAYOUT ===== */
+    .screens-area {
+      flex: 1;
+      min-height: 0;
+      max-height: 480px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .screens-wrapper {
+      display: flex;
+      width: 400%;
+      height: 100%;
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      will-change: transform;
+    }
+
+    .screen {
+      width: 25%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .screen-content {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 480px;
+      padding: clamp(4px, 1.5dvh, 14px) 16px;
+      gap: clamp(8px, 2dvh, 16px);
+    }
+
+    /* ===== FOOTER ===== */
+    .global-footer {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: clamp(4px, 1dvh, 10px) 20px clamp(6px, 1dvh, 12px);
+      gap: clamp(2px, 0.5dvh, 6px);
+      flex-shrink: 0;
+    }
+
+    /* ===== LOGO ===== */
+    .logo-header {
+      display: none;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+ #screen-4 .logo-header {
+      display: flex;
+    }
+
+    .vybs-logo {
+      height: clamp(34px, 6.5dvh, 58px);
+      width: auto;
+    }
+
+    /* ===== HEADLINES ===== */
+    .headline {
+      text-align: center;
+      text-transform: uppercase;
+      font-weight: 800;
+      font-size: clamp(21px, 4vw, 27px);
+      line-height: 1.2;
+      letter-spacing: 0.01em;
+    }
+
+    .headline--yellow { color: #ffc842; text-shadow: 0 2px 10px rgba(0,0,0,0.28); }
+    .headline--white  { color: #ffffff; text-shadow: 0 2px 10px rgba(0,0,0,0.28); }
+
+    .sub-headline {
+      text-align: center;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-size: clamp(12px, 2.8vw, 16px);
+      line-height: 1.2;
+      color: #ffc842;
+      opacity: 0.9;
+    }
+
+    /* ===== CARDS (shared) ===== */
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      cursor: pointer;
+      border: 3px solid transparent;
+      transition: border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card:active { transform: scale(0.94); }
+
+    .card.selected {
+      border-color: #ffc842;
+      box-shadow: 0 0 20px rgba(255, 200, 66, 0.4);
+    }
+
+    /* ===== SCREEN 1: Brand Grid (2×4) ===== */
+    .grid-2x4 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: repeat(4, 1fr);
+      gap: clamp(4px, 1dvh, 10px) clamp(6px, 2vw, 14px);
+      width: 100%;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .brand-card {
+      min-height: 0;
+      padding: 8px;
+    }
+
+    .brand-card img {
+      max-width: 58%;
+      max-height: 78%;
+      object-fit: contain;
+    }
+
+    /* ===== SCREEN 2: Goal Grid (2×2) ===== */
+    .grid-2x2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: clamp(8px, 1.8dvh, 16px) clamp(8px, 2vw, 16px);
+      width: 100%;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .goal-card {
+      min-height: 0;
+      padding: 10px;
+    }
+
+    .goal-card span {
+      font-size: clamp(28px, 8.5vw, 48px);
+      font-weight: 900;
+      color: #3a2d7a;
+      letter-spacing: -0.02em;
+    }
+
+    /* ===== SCREEN 3: Style Stack ===== */
+    #screen-3 { max-height: 700px; }
+
+    .card-stack {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(5px, 1dvh, 11px);
+      width: 100%;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .style-card {
+      flex: 1;
+      min-height: 0;
+      flex-direction: row;
+      gap: 14px;
+      padding: clamp(10px, 1.8dvh, 18px) 24px;
+      justify-content: center;
+      border-radius: 999px;
+    }
+
+    .card-emoji { font-size: clamp(26px, 3.8vw, 34px); line-height: 1; }
+
+    .card-label {
+      font-size: clamp(18px, 2.8vw, 21px);
+      font-weight: 700;
+      color: #1a1a2e;
+    }
+
+    /* ===== SCREEN 4: Results ===== */
+    .screen-4-content { justify-content: center; }
+
+    .result-card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: clamp(14px, 2.5dvh, 26px) clamp(14px, 4vw, 26px);
+      text-align: center;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.22);
+    }
+
+    .result-text {
+      font-size: clamp(13px, 3.5vw, 15px);
+      color: #222;
+      line-height: 1.5;
+      margin-bottom: 8px;
+      font-weight: 400;
+    }
+
+    .result-payoff {
+      font-size: clamp(13px, 3.5vw, 15px);
+      color: #222;
+      line-height: 1.5;
+      font-weight: 400;
+    }
+
+    .payoff-highlight {
+      color: #ee9500;
+      font-weight: 700;
+    }
+
+    .payoff-highlight--congrats {
+      font-size: clamp(19px, 4.2vw, 23px);
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    /* ===== CTA BUTTON ===== */
+    .cta-button {
+      display: block;
+      width: 100%;
+      max-width: 420px;
+      background: linear-gradient(90deg, #ffc030, #f9a000);
+      color: #1a1200;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 800;
+      font-size: clamp(15px, 3.5vw, 19px);
+      text-align: center;
+      text-decoration: none;
+      padding: clamp(14px, 2vw, 18px) 16px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      flex-shrink: 0;
+      box-shadow: 0 4px 18px rgba(249, 160, 0, 0.45);
+      letter-spacing: 0.02em;
+    }
+
+    .cta-button:hover {
+      transform: scale(1.04);
+      box-shadow: 0 8px 28px rgba(249, 160, 0, 0.55);
+    }
+
+    .cta-button:active {
+      transform: scale(0.95);
+      box-shadow: 0 2px 8px rgba(249, 160, 0, 0.3);
+    }
+
+    @keyframes ctaPulse {
+      0%, 100% { box-shadow: 0 4px 18px rgba(249, 160, 0, 0.45); }
+      50%       { box-shadow: 0 6px 30px rgba(249, 160, 0, 0.70); }
+    }
+
+    .cta-button.pulse { animation: ctaPulse 2s ease-in-out infinite; }
+
+    /* ===== SOCIAL PROOF ===== */
+    .social-proof {
+      font-size: clamp(14px, 2.5vw, 17px);
+      color: #ffc842;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    /* ===== PROGRESS BAR ===== */
+    .progress-section {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+    }
+
+    .step-label {
+      font-size: clamp(10px, 2.3vw, 13px);
+      font-weight: 700;
+      color: rgba(255,255,255,0.9);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+      letter-spacing: 1.5px;
+      transition: opacity 0.3s ease;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: clamp(22px, 2.8vw, 32px);
+      background: rgba(255,255,255,0.2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #ffc030, #f9a000);
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: width 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .progress-fill::after {
+      content: '';
+      position: absolute;
+      top: 0; left: -60%;
+      width: 60%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+      animation: shimmer 2s ease-in-out infinite;
+    }
+
+    @keyframes shimmer {
+      0%   { left: -60%; }
+      100% { left: 120%; }
+    }
+
+    .progress-fill span {
+      font-size: clamp(11px, 2vw, 13px);
+      font-weight: 700;
+      color: #3a2000;
+      position: relative;
+      z-index: 1;
+    }
+
+    .progress-fill.done { background: linear-gradient(90deg, #22e09a, #18c084); }
+    .progress-fill.done span { color: #ffffff; }
+
+    /* ===== REDIRECT BAR ===== */
+    .redirect-bar-wrap {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .redirect-label {
+      font-size: clamp(14px, 3.2vw, 17px);
+      font-weight: 700;
+      color: #fff;
+      text-align: center;
+      text-shadow: 0 1px 6px rgba(0,0,0,0.22);
+      letter-spacing: 0.01em;
+    }
+
+    .dots span {
+      opacity: 0;
+      display: inline-block;
+      animation: dotPop 1.2s ease-in-out infinite;
+    }
+    .dots span:nth-child(1) { animation-delay: 0.0s; }
+    .dots span:nth-child(2) { animation-delay: 0.3s; }
+    .dots span:nth-child(3) { animation-delay: 0.6s; }
+
+    @keyframes dotPop {
+      0%, 60%, 100% { opacity: 0; transform: translateY(0); }
+      30% { opacity: 1; transform: translateY(-2px); }
+    }
+
+    .redirect-track {
+      width: 100%;
+      height: clamp(56px, 7vw, 72px);
+      background: rgba(255,255,255,0.18);
+      border-radius: 999px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .bar-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      z-index: 2;
+      pointer-events: none;
+      text-shadow: 0 1px 6px rgba(0,0,0,0.25);
+    }
+
+    .redirect-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #22e09a, #18c084);
+      border-radius: 999px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .redirect-fill::after {
+      content: '';
+      position: absolute;
+      top: 0; left: -60%;
+      width: 60%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.38), transparent);
+      animation: shimmer 1.6s ease-in-out infinite;
+    }
+
+    @keyframes fillRedirect {
+      0%   { width: 0%; }
+      100% { width: 100%; }
+    }
+
+    .redirect-fill.go {
+      animation: fillRedirect 4s linear forwards;
+    }
+
+    /* ===== LEGAL ===== */
+    .legal {
+      font-size: 10px;
+      color: rgba(255,255,255,0.45);
+      text-align: center;
+      position: fixed;
+      bottom: 4px;
+      left: 0; right: 0;
+    }
+
+ /* ===== ADVERTISER DISCLOSURE TOOLTIP ===== */
+    .tooltipNew {
+      cursor: pointer;
+      display: inline-block;
+      text-decoration: underline;
+      text-decoration-style: dotted;
+    }
+    .tooltipNewPortal {
+      position: fixed;
+      left: 0;
+      top: 0;
+      z-index: 99999;
+      width: min(360px, calc(100vw - 24px));
+      background: #fff;
+      color: #333;
+      padding: 14px 16px;
+      border-radius: 12px;
+      box-shadow: 0 12px 38px rgba(0,0,0,0.18);
+      border: 1px solid rgba(0,0,0,0.06);
+      opacity: 0;
+      transform: translateY(6px);
+      pointer-events: none;
+      transition: opacity .18s ease, transform .18s ease;
+    }
+    .tooltipNewPortal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    .tooltipNewPortalTitle {
+      display: block;
+      font-weight: 750;
+      font-size: 13.5px;
+      margin-bottom: 6px;
+      letter-spacing: .2px;
+    }
+    .tooltipNewPortalText {
+      display: block;
+      font-size: 13px;
+      line-height: 1.5;
+      color: #555;
+    }
+    .tooltipNewPortalArrow {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: #fff;
+      transform: rotate(45deg);
+      border-left: 1px solid rgba(0,0,0,0.06);
+      border-top: 1px solid rgba(0,0,0,0.06);
+    }
+    .tooltipNewPortal[data-placement="bottom"] .tooltipNewPortalArrow {
+      top: -6px;
+    }
+    .tooltipNewPortal[data-placement="top"] .tooltipNewPortalArrow {
+      bottom: -6px;
+    }
+
+    /* ===== ENTRANCE ANIMATIONS ===== */
+    .anim-item {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                  transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    .screen.active .anim-item { opacity: 1; transform: translateY(0); }
+
+    .screen.active .anim-item:nth-child(1)  { transition-delay: 0.05s; }
+    .screen.active .anim-item:nth-child(2)  { transition-delay: 0.10s; }
+    .screen.active .anim-item:nth-child(3)  { transition-delay: 0.15s; }
+    .screen.active .anim-item:nth-child(4)  { transition-delay: 0.20s; }
+    .screen.active .anim-item:nth-child(5)  { transition-delay: 0.25s; }
+    .screen.active .anim-item:nth-child(6)  { transition-delay: 0.30s; }
+    .screen.active .anim-item:nth-child(7)  { transition-delay: 0.35s; }
+    .screen.active .anim-item:nth-child(8)  { transition-delay: 0.40s; }
+    .screen.active .anim-item:nth-child(9)  { transition-delay: 0.45s; }
+    .screen.active .anim-item:nth-child(10) { transition-delay: 0.50s; }
+
+    .screen.active .screen-content > .anim-item:nth-child(1) { transition-delay: 0.00s; }
+    .screen.active .screen-content > .anim-item:nth-child(2) { transition-delay: 0.08s; }
+    .screen.active .screen-content > .anim-item:nth-child(3) { transition-delay: 0.16s; }
+    .screen.active .screen-content > .anim-item:nth-child(4) { transition-delay: 0.24s; }
+    .screen.active .screen-content > .anim-item:nth-child(5) { transition-delay: 0.32s; }
+
+    @media (hover: hover) {
+      .card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+      }
+    }
+
+    @keyframes selectPop {
+      0%   { transform: scale(1); }
+      40%  { transform: scale(1.06); }
+      100% { transform: scale(1); }
+    }
+
+    .card.selected { animation: selectPop 0.25s ease; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (min-width: 600px) {
+      .screens-area { max-height: 640px; }
+
+      .style-card {
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+        padding: clamp(22px, 4dvh, 48px) 16px;
+        border-radius: 20px;
+      }
+
+      .screen-content { max-height: 700px; max-width: 480px; }
+      .global-footer { max-width: 480px; margin: 0 auto; }
+      .vybs-logo { height: clamp(46px, 7.5dvh, 72px); }
+      .headline { font-size: clamp(19px, 2.8vw, 27px); }
+      .goal-card span { font-size: clamp(34px, 4vw, 44px); }
+    }
+
+    @media (min-width: 1024px) {
+      .headline { font-size: clamp(21px, 1.9vw, 29px); }
+      .sub-headline { font-size: clamp(13px, 1.4vw, 18px); }
+      .card-label { font-size: clamp(17px, 1.4vw, 22px); }
+    }</style>
+<!-- END CUSTOM CSS -->
+
+    </head>
+    <body>
+          <main>
+    <canvas id="confettiCanvas"></canvas>
+
+    <div class="screens-area">
+      <div class="screens-wrapper" id="screensWrapper">
+
+        <!-- SCREEN 1: Gift Card Preference -->
+        <section class="screen active" id="screen-1">
+          <div class="screen-content">
+            <div class="logo-header anim-item">
+              <img src="images/healthywallet/VYBS_logo.svg" alt="VYBS" class="vybs-logo">
+            </div>
+            <h1 class="headline headline--yellow anim-item">WHICH GIFT CARD<br>DO YOU PREFER?</h1>
+            <div class="grid-2x4" id="brandGrid">
+              <div class="card brand-card anim-item" data-brand="Amazon">
+                <img src="images/healthywallet/Amazon_logo.svg" alt="Amazon">
+              </div>
+              <div class="card brand-card anim-item" data-brand="Visa">
+                <img src="images/healthywallet/Visa_Inc._logo.svg" alt="Visa">
+              </div>
+              <div class="card brand-card anim-item" data-brand="PayPal">
+                <img src="images/healthywallet/PayPal_logo.svg" alt="PayPal">
+              </div>
+              <div class="card brand-card anim-item" data-brand="G Pay">
+                <img src="images/healthywallet/Google_Pay_Logo.svg" alt="G Pay">
+              </div>
+              <div class="card brand-card anim-item" data-brand="Starbucks">
+                <img src="images/healthywallet/Starbucks_Logo.svg" alt="Starbucks">
+              </div>
+              <div class="card brand-card anim-item" data-brand="Target">
+                <img src="images/healthywallet/Target_logo.svg" alt="Target">
+              </div>
+              <div class="card brand-card anim-item" data-brand="Nike">
+                <img src="images/healthywallet/Logo_NIKE.svg" alt="Nike">
+              </div>
+              <div class="card brand-card anim-item" data-brand="Best Buy">
+                <img src="images/healthywallet/Best_Buy_logo.svg" alt="Best Buy">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCREEN 2: Weekly Earning Target -->
+        <section class="screen" id="screen-2">
+          <div class="screen-content">
+            <div class="logo-header anim-item">
+              <img src="images/healthywallet/VYBS_logo.svg" alt="VYBS" class="vybs-logo">
+            </div>
+            <h1 class="headline headline--yellow anim-item">SELECT YOUR WEEKLY<br>EARNING TARGET</h1>
+            <div class="grid-2x2" id="goalGrid">
+              <div class="card goal-card anim-item" data-goal="$50"><span>$50</span></div>
+              <div class="card goal-card anim-item" data-goal="$100"><span>$100</span></div>
+              <div class="card goal-card anim-item" data-goal="$200"><span>$200</span></div>
+              <div class="card goal-card anim-item" data-goal="$300+"><span>$300+</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCREEN 3: Game Style -->
+        <section class="screen" id="screen-3">
+          <div class="screen-content">
+            <div class="logo-header anim-item">
+              <img src="images/healthywallet/VYBS_logo.svg" alt="VYBS" class="vybs-logo">
+            </div>
+            <h1 class="headline headline--white anim-item">WHAT IS YOUR PREFERRED GAME STYLE?</h1>
+            <h2 class="sub-headline anim-item">SELECT THE OPTION THAT BEST DESCRIBES HOW YOU PLAY.</h2>
+            <div class="card-stack" id="styleGrid">
+              <div class="card style-card anim-item" data-style="Slots &amp; Chance">
+                <span class="card-emoji">🎲</span>
+                <span class="card-label">Slots &amp; Chance</span>
+              </div>
+              <div class="card style-card anim-item" data-style="Solitaire &amp; Puzzle">
+                <span class="card-emoji">🧩</span>
+                <span class="card-label">Solitaire &amp; Puzzle</span>
+              </div>
+              <div class="card style-card anim-item" data-style="Competitive &amp; Skill">
+                <span class="card-emoji">🎮</span>
+                <span class="card-label">Competitive &amp; Skill</span>
+              </div>
+              <div class="card style-card anim-item" data-style="Brain &amp; Trivia">
+                <span class="card-emoji">🧠</span>
+                <span class="card-label">Brain &amp; Trivia</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SCREEN 4: Completion -->
+        <section class="screen" id="screen-4">
+          <div class="screen-content screen-4-content">
+            <div class="logo-header anim-item">
+              <img src="images/healthywallet/VYBS_logo.svg" alt="VYBS" class="vybs-logo">
+            </div>
+            <h1 class="headline headline--white anim-item">QUIZ COMPLETE!<br>TASK ACCOMPLISHED!</h1>
+            <div class="result-card anim-item">
+              <span class="payoff-highlight payoff-highlight--congrats">Congratulations!</span>
+              <p class="result-text">Based on your <strong id="userStyle"></strong> profile and <strong id="userGoal"></strong> weekly goal, you've been matched with our top-tier reward track.</p>
+              <p class="result-payoff"><span class="payoff-highlight">Download the VYBS App</span> now to receive your <span class="rewardBrand"></span> reward.</p>
+            </div>
+            <div class="redirect-bar-wrap anim-item" id="redirectBarWrap">
+              <p class="redirect-label">Redirecting to the app<span class="dots"><span>.</span><span>.</span><span>.</span></span></p>
+              <div class="redirect-track">
+                <div class="redirect-fill" id="redirectFill"></div>
+                <span class="bar-text">Unlocking your $5 bonus</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <footer class="global-footer" id="globalFooter">
+      <p class="social-proof" id="socialProof" style="display:none"><em>We've given <strong>over $1M last month!</strong></em></p>
+      <div class="progress-section">
+        <p class="step-label" id="stepLabel">STEP 1 OF 4</p>
+      </div>
+    </footer>
+   <p class="legal"><span class="tooltipNew" data-tooltip-title="Advertiser Disclosure" data-tooltip-text="This site is supported by referral fees from the sites featured. The sites and advertisements that we present are from companies from which we receive compensation. We cannot and do not present information about every site or offer available.">Advertorial</span> | Powered by Healthy Wallet</p>
+  </main>
+
+<script>
+  (function () {
+    if (window.__tooltipNewLoaded) return;
+    window.__tooltipNewLoaded = true;
+    var GAP = 10;
+    var OFFSET = 10;
+    var MOBILE_MAX = 900;
+    var portal = null;
+    var activeTarget = null;
+    var hideTimer = null;
+    function isTouchLike() {
+      try {
+        return window.matchMedia("(pointer: coarse)").matches || window.innerWidth <= MOBILE_MAX;
+      } catch (e) {
+        return window.innerWidth <= MOBILE_MAX;
+      }
+    }
+    function ensurePortal() {
+      if (portal) return portal;
+      portal = document.createElement("div");
+      portal.className = "tooltipNewPortal";
+      portal.setAttribute("role", "tooltip");
+      portal.innerHTML =
+        '<span class="tooltipNewPortalArrow"></span>' +
+        '<strong class="tooltipNewPortalTitle"></strong>' +
+        '<span class="tooltipNewPortalText"></span>';
+      document.body.appendChild(portal);
+      portal.addEventListener("click", function (e) { e.stopPropagation(); });
+      portal.addEventListener("mouseenter", function () { clearTimeout(hideTimer); });
+      portal.addEventListener("mouseleave", function () { scheduleHide(); });
+      return portal;
+    }
+    function setContent(target) {
+      var p = ensurePortal();
+      p.querySelector(".tooltipNewPortalTitle").textContent = target.getAttribute("data-tooltip-title") || "";
+      p.querySelector(".tooltipNewPortalText").textContent  = target.getAttribute("data-tooltip-text")  || "";
+    }
+    function clamp(n, min, max) { return Math.max(min, Math.min(max, n)); }
+    function positionPortal(target) {
+      var p = ensurePortal();
+      var arrow = p.querySelector(".tooltipNewPortalArrow");
+      p.style.left = "0px";
+      p.style.top = "0px";
+      p.classList.add("is-visible");
+      var tRect = target.getBoundingClientRect();
+      var pRect = p.getBoundingClientRect();
+      var spaceBelow = window.innerHeight - tRect.bottom;
+      var spaceAbove = tRect.top;
+      var placement = (spaceBelow < pRect.height + OFFSET && spaceAbove >= pRect.height + OFFSET) ? "top" : "bottom";
+      p.setAttribute("data-placement", placement);
+      var top = (placement === "bottom") ? (tRect.bottom + OFFSET) : (tRect.top - pRect.height - OFFSET);
+      var idealLeft = tRect.left + (tRect.width / 2) - (pRect.width / 2);
+      var left = clamp(idealLeft, GAP, window.innerWidth - pRect.width - GAP);
+      p.style.left = left + "px";
+      p.style.top = top + "px";
+      var targetCenterX = tRect.left + (tRect.width / 2);
+      arrow.style.left = clamp(targetCenterX - left - 5, 12, pRect.width - 22) + "px";
+    }
+    function show(target) {
+      clearTimeout(hideTimer);
+      activeTarget = target;
+      setContent(target);
+      positionPortal(target);
+      ensurePortal().classList.add("is-visible");
+    }
+    function hide() {
+      clearTimeout(hideTimer);
+      if (!portal) return;
+      portal.classList.remove("is-visible");
+      activeTarget = null;
+    }
+    function scheduleHide() {
+      clearTimeout(hideTimer);
+      hideTimer = setTimeout(hide, 120);
+    }
+    function closestTooltipNew(el) {
+      while (el && el !== document) {
+        if (el.classList && el.classList.contains("tooltipNew")) return el;
+        el = el.parentNode;
+      }
+      return null;
+    }
+    document.addEventListener("mouseover", function (e) {
+      if (isTouchLike()) return;
+      var t = closestTooltipNew(e.target);
+      if (!t) return;
+      show(t);
+    });
+    document.addEventListener("mouseout", function (e) {
+      if (isTouchLike()) return;
+      var t = closestTooltipNew(e.target);
+      if (!t) return;
+      var related = e.relatedTarget;
+      if (related && closestTooltipNew(related) === t) return;
+      scheduleHide();
+    });
+    document.addEventListener("click", function (e) {
+      var t = closestTooltipNew(e.target);
+      if (!t) { hide(); return; }
+      if (isTouchLike()) {
+        e.stopPropagation();
+        if (activeTarget === t) hide();
+        else show(t);
+      }
+    });
+    window.addEventListener("scroll", function () { if (activeTarget) positionPortal(activeTarget); }, true);
+    window.addEventListener("resize", function () { if (activeTarget) positionPortal(activeTarget); });
+  }());
+  </script>
+
+  <script>
+  (function () {
+    'use strict';
+
+    var state = { brand: '', goal: '', style: '' };
+    var currentScreen = 0;
+    var wrapper      = document.getElementById('screensWrapper');
+    var progressFill = document.getElementById('progressFill');
+    var progressText = document.getElementById('progressText');
+    var stepLabel    = document.getElementById('stepLabel');
+
+    var steps = [
+      { pct: 25,  label: 'STEP 1 OF 4',          text: '25%' },
+      { pct: 50,  label: 'STEP 2 OF 4',          text: '50%' },
+      { pct: 75,  label: 'STEP 3 OF 4',          text: '75%' },
+      { pct: 100, label: '100% - QUALIFIED ✅', text: '✔︎' }
+    ];
+
+    function goToScreen(i) {
+      var screens = document.querySelectorAll('.screen');
+      screens[currentScreen].classList.remove('active');
+      currentScreen = i;
+      wrapper.style.transform = 'translateX(-' + (i * 25) + '%)';
+      setTimeout(function () { screens[i].classList.add('active'); }, 60);
+      updateProgress(i);
+      if (i === 3) { populateResults(); launchConfetti(); }
+    }
+
+    function updateProgress(i) {
+      var s = steps[i];
+      stepLabel.textContent = s.label;
+    }
+
+    function populateResults() {
+      document.getElementById('userStyle').textContent = state.style;
+      document.getElementById('userGoal').textContent  = state.goal;
+      var brandEl = document.getElementById('userBrand') || document.querySelector('.rewardBrand');
+      if (brandEl) brandEl.textContent = state.brand;
+      var sp = document.getElementById('socialProof');
+      if (sp) sp.style.display = 'block';
+      var fill = document.getElementById('redirectFill');
+      if (fill) {
+        setTimeout(function () { fill.classList.add('go'); }, 400);
+      }
+      setTimeout(function () {
+        window.open('https://vybs.sng.link/F7hng/o2gh?_dl=https%3A%2F%2Fgo.vybs.co%2Fdeeplink&psn={aff_sub2}&ve={device_os}&cl={transaction_id}&ip={ip}&pcrid={aff_unique5}&pscn={aff_sub}&pcn={aff_sub}&pcm=CPI&pcc=USD&pca={revenue}', '_blank');
+      }, 4400);
+    }
+
+    function launchConfetti() {
+      var canvas = document.getElementById('confettiCanvas');
+      if (!canvas) return;
+      canvas.width  = window.innerWidth;
+      canvas.height = window.innerHeight;
+      var ctx    = canvas.getContext('2d');
+      var colors = ['#ffc030', '#4e5bf0', '#22e09a', '#ff5e7e', '#ffffff', '#a78bfa'];
+      var pieces = [];
+      for (var n = 0; n < 140; n++) {
+        pieces.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height - canvas.height,
+          w: Math.random() * 9 + 4,
+          h: Math.random() * 5 + 3,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          vx: (Math.random() - 0.5) * 2.2,
+          vy: Math.random() * 3.2 + 1.4,
+          angle: Math.random() * Math.PI * 2,
+          spin: (Math.random() - 0.5) * 0.22,
+        });
+      }
+      var start = null;
+      var duration = 3200;
+      function draw(ts) {
+        if (!start) start = ts;
+        var elapsed = ts - start;
+        var alpha = Math.max(0, 1 - elapsed / duration);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        pieces.forEach(function (p) {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.angle += p.spin;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.angle);
+          ctx.globalAlpha = alpha;
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          ctx.restore();
+        });
+        if (elapsed < duration) requestAnimationFrame(draw);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      requestAnimationFrame(draw);
+    }
+
+    function setupCards(containerId, dataAttr, stateKey, nextScreen) {
+      var container = document.getElementById(containerId);
+      if (!container) return;
+      var cards = container.querySelectorAll('.card');
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          cards.forEach(function (c) { c.classList.remove('selected'); });
+          card.classList.add('selected');
+          state[stateKey] = card.getAttribute(dataAttr);
+          setTimeout(function () { goToScreen(nextScreen); }, 300);
+        });
+      });
+    }
+
+    setupCards('brandGrid', 'data-brand', 'brand', 1);
+    setupCards('goalGrid',  'data-goal',  'goal',  2);
+    setupCards('styleGrid', 'data-style', 'style', 3);
+
+    updateProgress(0);
+  }());
+
+
+document.getElementById('brandGrid').addEventListener('click', function (e) {
+      var card = e.target.closest('.brand-card');
+      if (card) {
+        var rewardBrand = document.querySelector('.rewardBrand');
+        if (rewardBrand) rewardBrand.textContent = card.dataset.brand;
+      }
+    });
+
+  </script>
+  
+    <!-- IMPRESSION-PIXELS -->
+<div data-hj-suppress style="width: 1px; height: 1px;">
+                                                                                                      <img class="optanon-category-C0002-C0004" src="aff_i"
+     width="0" height="0" style="display:none;" data-hj-suppress>
+                    </div>
+<!-- END IMPRESSION-PIXELS -->
+
+
+    </body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- GO Microservice -->
+<head>
+    <title>Please Wait...</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta http-equiv="cache-control" content="no-cache">
+
+    <script>
+        function jumpToDestination() {
+            window.location = "https://tracking.lifestylejournal.com/aff_c?offer_id=4208&url_id=&aff_id=1985&aff_sub=&aff_sub2=&aff_sub3=&aff_sub4=&aff_sub5=&aff_unique1=%7Baff_unique1%7D&aff_unique2=&aff_unique3=&aff_unique4=&aff_unique5=&aff_click_id=";
+        }
+
+        var onloadFunction = function() {
+            jumpToDestination();
+        };
+    </script>
+    
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1336704875060508');
+fbq('track', 'ContentView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1336704875060508&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body onload='onloadFunction();'>
+
+</body>
+</html>
